@@ -1,1 +1,1 @@
-Welcome to the EasyGame1 wiki!
+Welcome to the Catulus wiki!
